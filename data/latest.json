@@ -1,33 +1,15 @@
 {
-  "captured_at_utc": "2026-12-03T04:37:54+00:00",
+  "captured_at_utc": "2026-12-04T05:44:39+00:00",
   "count": 25,
   "rows": [
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "world",
       "market_id": "559651",
       "slug": "xi-jinping-out-before-2027",
       "question": "Xi Jinping out before 2027?",
-      "volume24hr_usd": 20218.075111,
-      "volume_total_usd": 17855190.385808,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 1.25,
-        "No": 98.75
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "world",
-      "market_id": "1397270",
-      "slug": "will-russia-capture-lyman-by-december-31-2026-774",
-      "question": "Will Russia capture Lyman by December 31, 2026?",
-      "volume24hr_usd": 3956.9,
-      "volume_total_usd": 623476.161485,
+      "volume24hr_usd": 112414.11525399999,
+      "volume_total_usd": 17976135.691427,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -39,7 +21,25 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "world",
+      "market_id": "1397270",
+      "slug": "will-russia-capture-lyman-by-december-31-2026-774",
+      "question": "Will Russia capture Lyman by December 31, 2026?",
+      "volume24hr_usd": 2223.3106850000004,
+      "volume_total_usd": 625699.4721700001,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 2.2,
+        "No": 97.8
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "world",
       "market_id": "5777421",
       "slug": "will-israel-annex-any-territory-by-march-31-20261016121413379",
@@ -52,12 +52,12 @@
         "No"
       ],
       "results_pct": {
-        "Yes": 10.0,
-        "No": 90.0
+        "Yes": 9.5,
+        "No": 90.5
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "world",
       "market_id": "5777420",
       "slug": "will-israel-annex-any-territory-by-june-30-20261016121413379",
@@ -75,7 +75,7 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "world",
       "market_id": "1939065",
       "slug": "will-israel-annex-any-territory-by-december-31-348",
@@ -88,307 +88,55 @@
         "No"
       ],
       "results_pct": {
-        "Yes": 3.0,
-        "No": 97.0
+        "Yes": 2.7,
+        "No": 97.3
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "tech",
       "market_id": "7287077",
       "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
       "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "volume24hr_usd": 257950.56520199997,
-      "volume_total_usd": 1473593.0775179998,
+      "volume24hr_usd": 324226.41298799997,
+      "volume_total_usd": 1795994.6784879998,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 4.65,
-        "No": 95.35
+        "Yes": 11.75,
+        "No": 88.25
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "tech",
-      "market_id": "7276615",
-      "slug": "h100-average-rental-price-in-december-2026-above-3pt20",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.20?",
-      "volume24hr_usd": 114473.99055,
-      "volume_total_usd": 274016.58517,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 28.5,
-        "No": 71.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7468164",
-      "slug": "will-rsa-2048-be-factored-by-december-31-2026",
-      "question": "Will the RSA-2048 challenge number be factored by December 31, 2026?",
-      "volume24hr_usd": 96267.37484400002,
-      "volume_total_usd": 243904.041474,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 1.5,
-        "No": 98.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7276618",
-      "slug": "h100-average-rental-price-in-december-2026-above-2pt90",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
-      "volume24hr_usd": 91683.24795299998,
-      "volume_total_usd": 314103.85376,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 61.5,
-        "No": 38.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7276617",
-      "slug": "h100-average-rental-price-in-december-2026-above-3pt00",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
-      "volume24hr_usd": 89840.84402799999,
-      "volume_total_usd": 431080.68075,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 48.5,
-        "No": 51.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7468166",
-      "slug": "will-rsa-2048-be-factored-by-december-31-2027",
-      "question": "Will the RSA-2048 challenge number be factored by December 31, 2027?",
-      "volume24hr_usd": 76604.34242999999,
-      "volume_total_usd": 216769.297949,
-      "end_date": "2028-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 14.5,
-        "No": 85.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7299416",
-      "slug": "gpu-compute-futures-traded-in-the-us-by-june-30-2027",
-      "question": "Will a GPU compute futures contract trade on a US exchange by June 30, 2027?",
-      "volume24hr_usd": 72391.842586,
-      "volume_total_usd": 122962.520876,
-      "end_date": "2027-07-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 67.5,
-        "No": 32.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "6999519",
-      "slug": "will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
-      "question": "Will 7 or more Jensen Huang affairs be reported by December 31?",
-      "volume24hr_usd": 70007.247769,
-      "volume_total_usd": 181474.15743900003,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 6.8,
-        "No": 93.2
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7277903",
-      "slug": "b200-average-rental-price-in-january-2027-above-9pt00",
-      "question": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
-      "volume24hr_usd": 61116.493275,
-      "volume_total_usd": 329663.17180300003,
-      "end_date": "2027-02-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 51.5,
-        "No": 48.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7276616",
-      "slug": "h100-average-rental-price-in-december-2026-above-3pt10",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.10?",
-      "volume24hr_usd": 56212.061670999996,
-      "volume_total_usd": 591643.122616,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 36.5,
-        "No": 63.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "6975336",
-      "slug": "kimberly-powell-announced-resignation-or-removal-by-december-31-2026",
-      "question": "Kimberly Powell announced resignation or removal by December 31, 2026?",
-      "volume24hr_usd": 52077.60336299999,
-      "volume_total_usd": 449348.633965,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 22.5,
-        "No": 77.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7468165",
-      "slug": "will-rsa-2048-be-factored-by-march-31-2027",
-      "question": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
-      "volume24hr_usd": 48068.706165,
-      "volume_total_usd": 142718.36857299999,
+      "market_id": "7277949",
+      "slug": "b200-average-rental-price-in-march-2027-above-9pt50",
+      "question": "Will the average Ornn B200 rental price in March 2027 be above $9.50?",
+      "volume24hr_usd": 151111.641935,
+      "volume_total_usd": 219319.302616,
       "end_date": "2027-04-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 5.15,
-        "No": 94.85
+        "Yes": 43.5,
+        "No": 56.5
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "tech",
       "market_id": "7287078",
       "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
       "question": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-      "volume24hr_usd": 45042.879187,
-      "volume_total_usd": 606367.574454,
+      "volume24hr_usd": 129158.647752,
+      "volume_total_usd": 735257.1686770001,
       "end_date": "2027-04-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 16.5,
-        "No": 83.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7278004",
-      "slug": "h100-average-rental-price-in-january-2027-above-3pt00",
-      "question": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
-      "volume24hr_usd": 42113.781178,
-      "volume_total_usd": 529137.533999,
-      "end_date": "2027-02-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 47.5,
-        "No": 52.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7330164",
-      "slug": "nvidia-resumes-china-ai-chip-shipments-by-june-30-2027",
-      "question": "Will NVIDIA resume China AI chip shipments by June 30, 2027?",
-      "volume24hr_usd": 39472.881969,
-      "volume_total_usd": 54777.137182,
-      "end_date": "2027-07-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 42.0,
-        "No": 58.0
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7362352",
-      "slug": "h200-average-rental-price-in-january-2027-above-7pt00",
-      "question": "Will the average Ornn H200 rental price in January 2027 be above $7.00?",
-      "volume24hr_usd": 38391.969263,
-      "volume_total_usd": 276663.493092,
-      "end_date": "2027-02-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 35.5,
-        "No": 64.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
-      "category": "tech",
-      "market_id": "7277960",
-      "slug": "b200-average-rental-price-in-june-2027-above-11pt00",
-      "question": "Will the average Ornn B200 rental price in June 2027 be above $11.00?",
-      "volume24hr_usd": 37373.564394,
-      "volume_total_usd": 273477.570804,
-      "end_date": "2027-07-01",
       "options": [
         "Yes",
         "No"
@@ -399,57 +147,309 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "tech",
-      "market_id": "6993355",
-      "slug": "another-nvidia-board-member-announced-resignation-or-removal-by-december-31-2026",
-      "question": "Another NVIDIA board member announced resignation or removal by December 31, 2026?",
-      "volume24hr_usd": 36783.492591,
-      "volume_total_usd": 283651.75367,
+      "market_id": "7277464",
+      "slug": "b300-average-rental-price-in-december-2026-above-12pt00",
+      "question": "Will the average Ornn B300 rental price in December 2026 be above $12.00?",
+      "volume24hr_usd": 122223.484483,
+      "volume_total_usd": 519681.869877,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 22.5,
-        "No": 77.5
+        "Yes": 18.5,
+        "No": 81.5
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "tech",
-      "market_id": "7276619",
-      "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
-      "volume24hr_usd": 36741.93026,
-      "volume_total_usd": 320478.893192,
+      "market_id": "7468164",
+      "slug": "will-rsa-2048-be-factored-by-december-31-2026",
+      "question": "Will the RSA-2048 challenge number be factored by December 31, 2026?",
+      "volume24hr_usd": 100054.40634999998,
+      "volume_total_usd": 350393.273614,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 76.0,
-        "No": 24.0
+        "Yes": 2.45,
+        "No": 97.55
       }
     },
     {
-      "captured_at_utc": "2026-12-03T04:37:54+00:00",
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
       "category": "tech",
-      "market_id": "7277666",
-      "slug": "b300-average-rental-price-in-february-2027-above-10pt00",
-      "question": "Will the average Ornn B300 rental price in February 2027 be above $10.00?",
-      "volume24hr_usd": 36679.162997,
-      "volume_total_usd": 105538.558721,
+      "market_id": "7362306",
+      "slug": "h200-average-rental-price-in-december-2026-above-6pt25",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+      "volume24hr_usd": 96706.57344900002,
+      "volume_total_usd": 448016.568715,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 64.5,
+        "No": 35.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7278016",
+      "slug": "h100-average-rental-price-in-february-2027-above-3pt00",
+      "question": "Will the average Ornn H100 rental price in February 2027 be above $3.00?",
+      "volume24hr_usd": 83402.529845,
+      "volume_total_usd": 196572.237156,
       "end_date": "2027-03-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 66.5,
-        "No": 33.5
+        "Yes": 51.5,
+        "No": 48.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7468165",
+      "slug": "will-rsa-2048-be-factored-by-march-31-2027",
+      "question": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
+      "volume24hr_usd": 81007.304651,
+      "volume_total_usd": 291990.32339599996,
+      "end_date": "2027-04-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 6.75,
+        "No": 93.25
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7277634",
+      "slug": "b200-average-rental-price-in-december-2026-above-9pt20",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.20?",
+      "volume24hr_usd": 78015.740671,
+      "volume_total_usd": 464076.364428,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 30.5,
+        "No": 69.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "6977084",
+      "slug": "will-jensen-huang-be-arrested-by-december-31-2026",
+      "question": "Will Jensen Huang be arrested by December 31, 2026?",
+      "volume24hr_usd": 68459.69751700001,
+      "volume_total_usd": 318853.34012999997,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 5.25,
+        "No": 94.75
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7287079",
+      "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2027",
+      "question": "Jensen Huang announced resignation or removal again by December 31, 2027?",
+      "volume24hr_usd": 56877.101709999995,
+      "volume_total_usd": 573124.631442,
+      "end_date": "2028-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 41.5,
+        "No": 58.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7277636",
+      "slug": "b200-average-rental-price-in-december-2026-above-8pt80",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
+      "volume24hr_usd": 54726.144228,
+      "volume_total_usd": 249074.601342,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 58.5,
+        "No": 41.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7276618",
+      "slug": "h100-average-rental-price-in-december-2026-above-2pt90",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+      "volume24hr_usd": 54042.271342,
+      "volume_total_usd": 369904.89806599997,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 64.5,
+        "No": 35.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7277635",
+      "slug": "b200-average-rental-price-in-december-2026-above-9pt00",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.00?",
+      "volume24hr_usd": 52837.716464000005,
+      "volume_total_usd": 682913.63633,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 43.5,
+        "No": 56.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7277633",
+      "slug": "b200-average-rental-price-in-december-2026-above-9pt40",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.40?",
+      "volume24hr_usd": 50995.82434400001,
+      "volume_total_usd": 375079.47219799994,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 20.5,
+        "No": 79.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7276617",
+      "slug": "h100-average-rental-price-in-december-2026-above-3pt00",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $3.00?",
+      "volume24hr_usd": 50101.452737,
+      "volume_total_usd": 481643.183487,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 47.5,
+        "No": 52.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7362364",
+      "slug": "h200-average-rental-price-in-january-2027-above-6pt50",
+      "question": "Will the average Ornn H200 rental price in January 2027 be above $6.50?",
+      "volume24hr_usd": 49670.164006,
+      "volume_total_usd": 204807.13348699998,
+      "end_date": "2027-02-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 46.5,
+        "No": 53.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7362307",
+      "slug": "h200-average-rental-price-in-december-2026-above-6pt00",
+      "question": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
+      "volume24hr_usd": 45351.22645,
+      "volume_total_usd": 314657.64397300006,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 74.5,
+        "No": 25.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "4418549",
+      "slug": "will-ai-solve-the-riemann-hypothesis-in-2026",
+      "question": "AI lab announces Riemann Hypothesis solution in 2026?",
+      "volume24hr_usd": 44650.94261300001,
+      "volume_total_usd": 1259233.8515459998,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 46.0,
+        "No": 54.0
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-04T05:44:39+00:00",
+      "category": "tech",
+      "market_id": "7277632",
+      "slug": "b200-average-rental-price-in-december-2026-above-9pt60",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $9.60?",
+      "volume24hr_usd": 44040.309543,
+      "volume_total_usd": 618548.19028,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 15.5,
+        "No": 84.5
       }
     }
   ]
