@@ -1,15 +1,15 @@
 {
-  "captured_at_utc": "2026-12-17T11:27:51+00:00",
+  "captured_at_utc": "2026-12-17T17:42:25+00:00",
   "count": 25,
   "rows": [
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "world",
       "market_id": "559651",
       "slug": "xi-jinping-out-before-2027",
       "question": "Xi Jinping out before 2027?",
-      "volume24hr_usd": 107044.585888,
-      "volume_total_usd": 18873355.318392,
+      "volume24hr_usd": 100359.005888,
+      "volume_total_usd": 18873842.618392,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -21,43 +21,25 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "world",
       "market_id": "1397270",
       "slug": "will-russia-capture-lyman-by-december-31-2026-774",
       "question": "Will Russia capture Lyman by December 31, 2026?",
-      "volume24hr_usd": 2095.0,
-      "volume_total_usd": 631461.232365,
+      "volume24hr_usd": 502.106037,
+      "volume_total_usd": 631963.338402,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 1.15,
-        "No": 98.85
+        "Yes": 1.0,
+        "No": 99.0
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "world",
-      "market_id": "1939065",
-      "slug": "will-israel-annex-any-territory-by-december-31-348",
-      "question": "Will Israel annex any territory by December 31?",
-      "volume24hr_usd": 308.23,
-      "volume_total_usd": 100098.295344,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 1.45,
-        "No": 98.55
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "world",
       "market_id": "5777421",
       "slug": "will-israel-annex-any-territory-by-march-31-20261016121413379",
@@ -70,12 +52,12 @@
         "No"
       ],
       "results_pct": {
-        "Yes": 4.15,
-        "No": 95.85
+        "Yes": 4.1,
+        "No": 95.9
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "world",
       "market_id": "5777420",
       "slug": "will-israel-annex-any-territory-by-june-30-20261016121413379",
@@ -88,36 +70,72 @@
         "No"
       ],
       "results_pct": {
-        "Yes": 11.0,
-        "No": 89.0
+        "Yes": 11.5,
+        "No": 88.5
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "2431412",
-      "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 138427.842427,
-      "volume_total_usd": 1323304.2294,
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "world",
+      "market_id": "1939065",
+      "slug": "will-israel-annex-any-territory-by-december-31-348",
+      "question": "Will Israel annex any territory by December 31?",
+      "volume24hr_usd": 0.0,
+      "volume_total_usd": 100098.295344,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 10.5,
-        "No": 89.5
+        "Yes": 1.55,
+        "No": 98.45
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "2431412",
+      "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 139364.708901,
+      "volume_total_usd": 1362336.045197,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 11.0,
+        "No": 89.0
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "2431420",
+      "slug": "will-mistral-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will Mistral have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 122756.108439,
+      "volume_total_usd": 433082.902503,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 1.95,
+        "No": 98.05
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
       "market_id": "676740",
       "slug": "will-microsoft-be-the-largest-company-in-the-world-by-market-cap-on-december-31-481",
       "question": "Will Microsoft be the largest company in the world by market cap on December 31?",
-      "volume24hr_usd": 103924.417,
-      "volume_total_usd": 1790447.412875,
+      "volume24hr_usd": 105343.501,
+      "volume_total_usd": 1791866.496875,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -129,157 +147,67 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
       "market_id": "7649686",
       "slug": "bitcoin-cryptography-broken-by-june-30-2027",
       "question": "Will Bitcoin's cryptography be broken by June 30, 2027?",
-      "volume24hr_usd": 91361.148761,
-      "volume_total_usd": 119580.261323,
+      "volume24hr_usd": 94087.649729,
+      "volume_total_usd": 122306.762291,
       "end_date": "2027-07-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 9.5,
-        "No": 90.5
+        "Yes": 8.5,
+        "No": 91.5
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
       "market_id": "7649691",
       "slug": "bitcoin-cryptography-broken-by-december-31-2027",
       "question": "Will Bitcoin's cryptography be broken by December 31, 2027?",
-      "volume24hr_usd": 86543.244197,
-      "volume_total_usd": 100287.31794,
+      "volume24hr_usd": 87238.352175,
+      "volume_total_usd": 101083.655918,
       "end_date": "2028-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 11.0,
-        "No": 89.0
+        "Yes": 11.5,
+        "No": 88.5
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "676742",
-      "slug": "will-alphabet-be-the-largest-company-in-the-world-by-market-cap-on-december-31-872",
-      "question": "Will Alphabet be the largest company in the world by market cap on December 31?",
-      "volume24hr_usd": 69754.905,
-      "volume_total_usd": 1746058.396389,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 0.7,
-        "No": 99.3
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "676739",
-      "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
-      "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "volume24hr_usd": 63331.174874,
-      "volume_total_usd": 2805002.125848,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 1.0,
-        "No": 99.0
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "7277948",
-      "slug": "b200-average-rental-price-in-march-2027-above-10pt00",
-      "question": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
-      "volume24hr_usd": 61985.553846,
-      "volume_total_usd": 240003.014561,
-      "end_date": "2027-04-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 23.5,
-        "No": 76.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "2431414",
-      "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 61527.12169,
-      "volume_total_usd": 927034.552418,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 64.9,
-        "No": 35.1
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
       "market_id": "7287077",
       "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
       "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "volume24hr_usd": 61113.540015,
-      "volume_total_usd": 4422183.33536,
+      "volume24hr_usd": 81228.363459,
+      "volume_total_usd": 4451804.883102,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 4.55,
-        "No": 95.45
+        "Yes": 4.35,
+        "No": 95.65
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
-      "market_id": "676741",
-      "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291",
-      "question": "Will Apple be the largest company in the world by market cap on December 31?",
-      "volume24hr_usd": 58777.40307,
-      "volume_total_usd": 2148241.728493,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 98.3,
-        "No": 1.7
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "7277903",
-      "slug": "b200-average-rental-price-in-january-2027-above-9pt00",
-      "question": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
-      "volume24hr_usd": 52598.528597,
-      "volume_total_usd": 659858.277947,
+      "market_id": "7362370",
+      "slug": "h200-average-rental-price-in-january-2027-above-6pt00",
+      "question": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
+      "volume24hr_usd": 81115.260702,
+      "volume_total_usd": 890983.722127,
       "end_date": "2027-02-01",
       "options": [
         "Yes",
@@ -291,14 +219,14 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
-      "market_id": "7362370",
-      "slug": "h200-average-rental-price-in-january-2027-above-6pt00",
-      "question": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
-      "volume24hr_usd": 49147.34547,
-      "volume_total_usd": 853332.236895,
-      "end_date": "2027-02-01",
+      "market_id": "7277948",
+      "slug": "b200-average-rental-price-in-march-2027-above-10pt00",
+      "question": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
+      "volume24hr_usd": 61990.453846,
+      "volume_total_usd": 240007.914561,
+      "end_date": "2027-04-01",
       "options": [
         "Yes",
         "No"
@@ -309,43 +237,151 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "7277903",
+      "slug": "b200-average-rental-price-in-january-2027-above-9pt00",
+      "question": "Will the average Ornn B200 rental price in January 2027 be above $9.00?",
+      "volume24hr_usd": 61598.989551,
+      "volume_total_usd": 668867.738901,
+      "end_date": "2027-02-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 30.5,
+        "No": 69.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "676742",
+      "slug": "will-alphabet-be-the-largest-company-in-the-world-by-market-cap-on-december-31-872",
+      "question": "Will Alphabet be the largest company in the world by market cap on December 31?",
+      "volume24hr_usd": 56935.805,
+      "volume_total_usd": 1748783.246389,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 0.25,
+        "No": 99.75
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "2431414",
+      "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 45884.554473,
+      "volume_total_usd": 934225.822833,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 65.25,
+        "No": 34.75
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
       "market_id": "2431413",
       "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
       "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 45466.0803,
-      "volume_total_usd": 1057843.068169,
+      "volume24hr_usd": 41332.179965,
+      "volume_total_usd": 1068550.392263,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 17.0,
-        "No": 83.0
+        "Yes": 17.5,
+        "No": 82.5
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
-      "market_id": "4412298",
-      "slug": "will-anthropic-announce-a-millennium-prize-solution-by-december-31-2026",
-      "question": "Will Anthropic announce a Millennium Prize solution by December 31, 2026?",
-      "volume24hr_usd": 41824.6365,
-      "volume_total_usd": 690807.456399,
+      "market_id": "676741",
+      "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291",
+      "question": "Will Apple be the largest company in the world by market cap on December 31?",
+      "volume24hr_usd": 39909.801231,
+      "volume_total_usd": 2151640.072975,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 99.95,
-        "No": 0.05
+        "Yes": 97.75,
+        "No": 2.25
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "7277638",
+      "slug": "b200-average-rental-price-in-december-2026-above-8pt40",
+      "question": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
+      "volume24hr_usd": 38866.027152,
+      "volume_total_usd": 251689.546197,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 74.5,
+        "No": 25.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "7277654",
+      "slug": "b300-average-rental-price-in-january-2027-above-11pt00",
+      "question": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
+      "volume24hr_usd": 35457.556516,
+      "volume_total_usd": 644921.821788,
+      "end_date": "2027-02-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 31.5,
+        "No": 68.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "676739",
+      "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+      "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+      "volume24hr_usd": 35078.745893,
+      "volume_total_usd": 2811682.879984,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 1.6,
+        "No": 98.4
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
       "market_id": "7523814",
       "slug": "will-applied-digital-default-before-2028-1",
@@ -363,93 +399,57 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "7277656",
-      "slug": "b300-average-rental-price-in-january-2027-above-10pt00",
-      "question": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
-      "volume24hr_usd": 32063.137865,
-      "volume_total_usd": 101193.605143,
-      "end_date": "2027-02-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 59.5,
-        "No": 40.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "7277651",
-      "slug": "b300-average-rental-price-in-january-2027-above-12pt50",
-      "question": "Will the average Ornn B300 rental price in January 2027 be above $12.50?",
-      "volume24hr_usd": 31994.305642,
-      "volume_total_usd": 596055.920345,
-      "end_date": "2027-02-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 10.5,
-        "No": 89.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "7277638",
-      "slug": "b200-average-rental-price-in-december-2026-above-8pt40",
-      "question": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-      "volume24hr_usd": 30592.657467,
-      "volume_total_usd": 242688.665615,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 76.5,
-        "No": 23.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
-      "category": "tech",
-      "market_id": "7277466",
-      "slug": "b300-average-rental-price-in-december-2026-above-11pt00",
-      "question": "Will the average Ornn B300 rental price in December 2026 be above $11.00?",
-      "volume24hr_usd": 29926.483363,
-      "volume_total_usd": 707088.584596,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 5.35,
-        "No": 94.65
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-17T11:27:51+00:00",
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
       "category": "tech",
       "market_id": "7737435",
       "slug": "will-recursion-default-before-2028",
       "question": "Will Recursion default before 2028?",
-      "volume24hr_usd": 29708.454836,
-      "volume_total_usd": 38473.910612,
+      "volume24hr_usd": 32076.414836,
+      "volume_total_usd": 40970.290612,
       "end_date": "2028-01-31",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 14.5,
-        "No": 85.5
+        "Yes": 12.5,
+        "No": 87.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "7276618",
+      "slug": "h100-average-rental-price-in-december-2026-above-2pt90",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.90?",
+      "volume24hr_usd": 28735.470866,
+      "volume_total_usd": 1032840.124616,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 8.5,
+        "No": 91.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-17T17:42:25+00:00",
+      "category": "tech",
+      "market_id": "2698827",
+      "slug": "will-discord-not-ipo-by-december-31-2027-20260626210212286",
+      "question": "Will Discord not IPO by December 31, 2027?",
+      "volume24hr_usd": 27559.685767,
+      "volume_total_usd": 316245.02237,
+      "end_date": "2028-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 76.85,
+        "No": 23.15
       }
     }
   ]
