@@ -1,15 +1,15 @@
 {
-  "captured_at_utc": "2026-12-18T23:22:36+00:00",
+  "captured_at_utc": "2026-12-19T04:05:58+00:00",
   "count": 25,
   "rows": [
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "world",
       "market_id": "559651",
       "slug": "xi-jinping-out-before-2027",
       "question": "Xi Jinping out before 2027?",
-      "volume24hr_usd": 87733.34279,
-      "volume_total_usd": 19058751.821848,
+      "volume24hr_usd": 84285.176778,
+      "volume_total_usd": 19060804.465836,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -21,30 +21,12 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
-      "category": "world",
-      "market_id": "1397270",
-      "slug": "will-russia-capture-lyman-by-december-31-2026-774",
-      "question": "Will Russia capture Lyman by December 31, 2026?",
-      "volume24hr_usd": 155.03,
-      "volume_total_usd": 632118.368402,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 0.85,
-        "No": 99.15
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "world",
       "market_id": "5777421",
       "slug": "will-israel-annex-any-territory-by-march-31-20261016121413379",
       "question": "Will Israel annex any territory by March 31?",
-      "volume24hr_usd": 32.337448,
+      "volume24hr_usd": 0.0,
       "volume_total_usd": 226.163405,
       "end_date": "2027-04-01",
       "options": [
@@ -57,7 +39,7 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "world",
       "market_id": "5777420",
       "slug": "will-israel-annex-any-territory-by-june-30-20261016121413379",
@@ -70,12 +52,12 @@
         "No"
       ],
       "results_pct": {
-        "Yes": 7.5,
-        "No": 92.5
+        "Yes": 7.0,
+        "No": 93.0
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "world",
       "market_id": "1939065",
       "slug": "will-israel-annex-any-territory-by-december-31-348",
@@ -93,13 +75,31 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
+      "category": "world",
+      "market_id": "1397270",
+      "slug": "will-russia-capture-lyman-by-december-31-2026-774",
+      "question": "Will Russia capture Lyman by December 31, 2026?",
+      "volume24hr_usd": 0.0,
+      "volume_total_usd": 632118.368402,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 0.85,
+        "No": 99.15
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "7287077",
       "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
       "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "volume24hr_usd": 99120.797809,
-      "volume_total_usd": 4560498.225925,
+      "volume24hr_usd": 92352.810924,
+      "volume_total_usd": 4561614.400707,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -111,31 +111,67 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "6999516",
       "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
       "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "volume24hr_usd": 82059.620399,
-      "volume_total_usd": 690420.225111,
+      "volume24hr_usd": 84760.411565,
+      "volume_total_usd": 694779.88264,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 31.0,
-        "No": 69.0
+        "Yes": 30.5,
+        "No": 69.5
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
+      "category": "tech",
+      "market_id": "7737434",
+      "slug": "will-midjourney-default-before-2028",
+      "question": "Will Midjourney default before 2028?",
+      "volume24hr_usd": 66671.667704,
+      "volume_total_usd": 87541.12174,
+      "end_date": "2028-01-31",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 11.5,
+        "No": 88.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
+      "category": "tech",
+      "market_id": "7492518",
+      "slug": "will-anthropic-ant-2027-revenue-be-above-100b",
+      "question": "Will Anthropic (ANT) 2027 revenue be above $100B?",
+      "volume24hr_usd": 62587.44837,
+      "volume_total_usd": 180598.890124,
+      "end_date": "2028-02-25",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 88.5,
+        "No": 11.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "7560590",
       "slug": "cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31",
       "question": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
-      "volume24hr_usd": 61972.290382,
-      "volume_total_usd": 272847.431373,
+      "volume24hr_usd": 62125.290382,
+      "volume_total_usd": 273047.431373,
       "end_date": "2027-04-01",
       "options": [
         "Yes",
@@ -147,175 +183,175 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
-      "category": "tech",
-      "market_id": "2431412",
-      "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 47247.907699,
-      "volume_total_usd": 1429671.212941,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 5.0,
-        "No": 95.0
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
-      "category": "tech",
-      "market_id": "2431414",
-      "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 44054.770465,
-      "volume_total_usd": 988145.527952,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 70.55,
-        "No": 29.45
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
-      "category": "tech",
-      "market_id": "2431413",
-      "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 37163.656162,
-      "volume_total_usd": 1123872.035817,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 17.5,
-        "No": 82.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
-      "category": "tech",
-      "market_id": "7737434",
-      "slug": "will-midjourney-default-before-2028",
-      "question": "Will Midjourney default before 2028?",
-      "volume24hr_usd": 35907.206285,
-      "volume_total_usd": 56776.660321,
-      "end_date": "2028-01-31",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 9.5,
-        "No": 90.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "7277638",
       "slug": "b200-average-rental-price-in-december-2026-above-8pt40",
       "question": "Will the average Ornn B200 rental price in December 2026 be above $8.40?",
-      "volume24hr_usd": 33333.439778,
-      "volume_total_usd": 285093.985975,
+      "volume24hr_usd": 45062.464422,
+      "volume_total_usd": 297016.660619,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 48.5,
-        "No": 51.5
+        "Yes": 43.5,
+        "No": 56.5
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
-      "market_id": "7277952",
-      "slug": "b200-average-rental-price-in-march-2027-above-8pt00",
-      "question": "Will the average Ornn B200 rental price in March 2027 be above $8.00?",
-      "volume24hr_usd": 32860.506874,
-      "volume_total_usd": 590366.535725,
-      "end_date": "2027-04-01",
+      "market_id": "2431412",
+      "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 41358.373357,
+      "volume_total_usd": 1436854.090441,
+      "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 50.5,
-        "No": 49.5
+        "Yes": 6.5,
+        "No": 93.5
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "7737432",
       "slug": "will-physical-intelligence-default-before-2028",
       "question": "Will Physical Intelligence default before 2028?",
-      "volume24hr_usd": 30966.646583,
-      "volume_total_usd": 46368.107847,
+      "volume24hr_usd": 39388.751124,
+      "volume_total_usd": 54790.212388,
       "end_date": "2028-01-31",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 14.5,
-        "No": 85.5
+        "Yes": 13.0,
+        "No": 87.0
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
-      "market_id": "7276621",
-      "slug": "h100-average-rental-price-in-december-2026-above-2pt60",
-      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.60?",
-      "volume24hr_usd": 30580.585639,
-      "volume_total_usd": 121696.235377,
+      "market_id": "2431414",
+      "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 38871.878575,
+      "volume_total_usd": 990273.08644,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 94.35,
-        "No": 5.65
+        "Yes": 71.4,
+        "No": 28.6
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
+      "category": "tech",
+      "market_id": "2431413",
+      "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 35960.867512,
+      "volume_total_usd": 1128625.235227,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 18.5,
+        "No": 81.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
+      "category": "tech",
+      "market_id": "7276621",
+      "slug": "h100-average-rental-price-in-december-2026-above-2pt60",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.60?",
+      "volume24hr_usd": 31390.745639,
+      "volume_total_usd": 123770.925377,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 94.95,
+        "No": 5.05
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "7523811",
       "slug": "will-crusoe-default-before-2028-1",
       "question": "Will Crusoe default before 2028?",
-      "volume24hr_usd": 29918.628,
-      "volume_total_usd": 77396.728821,
+      "volume24hr_usd": 30019.628,
+      "volume_total_usd": 77497.728821,
       "end_date": "2028-01-31",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 12.0,
-        "No": 88.0
+        "Yes": 11.5,
+        "No": 88.5
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
+      "category": "tech",
+      "market_id": "7523818",
+      "slug": "will-fluidstack-default-before-2028-1",
+      "question": "Will Fluidstack default before 2028?",
+      "volume24hr_usd": 27911.489745,
+      "volume_total_usd": 50600.099036,
+      "end_date": "2028-01-31",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 21.5,
+        "No": 78.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
+      "category": "tech",
+      "market_id": "7492520",
+      "slug": "will-anthropic-ant-2027-revenue-be-above-140b",
+      "question": "Will Anthropic (ANT) 2027 revenue be above $140B?",
+      "volume24hr_usd": 27318.317054,
+      "volume_total_usd": 119747.290718,
+      "end_date": "2028-02-25",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 55.5,
+        "No": 44.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "2431417",
       "slug": "will-xai-have-the-best-ai-model-at-the-end-of-december-2026",
       "question": "Will xAI have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 29107.168002,
-      "volume_total_usd": 560129.590909,
+      "volume24hr_usd": 25928.729002,
+      "volume_total_usd": 562107.601909,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -327,43 +363,25 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
-      "market_id": "7523818",
-      "slug": "will-fluidstack-default-before-2028-1",
-      "question": "Will Fluidstack default before 2028?",
-      "volume24hr_usd": 28273.421433,
-      "volume_total_usd": 50567.099036,
+      "market_id": "7523817",
+      "slug": "will-reflection-default-before-2028-1",
+      "question": "Will Reflection default before 2028?",
+      "volume24hr_usd": 25315.409184,
+      "volume_total_usd": 63028.232376,
       "end_date": "2028-01-31",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 20.5,
-        "No": 79.5
+        "Yes": 12.0,
+        "No": 88.0
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
-      "category": "tech",
-      "market_id": "7492518",
-      "slug": "will-anthropic-ant-2027-revenue-be-above-100b",
-      "question": "Will Anthropic (ANT) 2027 revenue be above $100B?",
-      "volume24hr_usd": 27235.057039,
-      "volume_total_usd": 145246.498793,
-      "end_date": "2028-02-25",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 86.5,
-        "No": 13.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "7737441",
       "slug": "will-fireworks-ai-default-before-2028",
@@ -381,13 +399,31 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
+      "category": "tech",
+      "market_id": "2874991",
+      "slug": "will-grok-5-be-released-by-december-31-2026-20260710195520922-353-996",
+      "question": "Will Grok 5 be released by December 31, 2026?",
+      "volume24hr_usd": 24004.0202,
+      "volume_total_usd": 42710.600273,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 1.55,
+        "No": 98.45
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "7737435",
       "slug": "will-recursion-default-before-2028",
       "question": "Will Recursion default before 2028?",
-      "volume24hr_usd": 23333.66853,
-      "volume_total_usd": 64510.106066,
+      "volume24hr_usd": 23433.66853,
+      "volume_total_usd": 64610.106066,
       "end_date": "2028-01-31",
       "options": [
         "Yes",
@@ -399,12 +435,12 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
+      "captured_at_utc": "2026-12-19T04:05:58+00:00",
       "category": "tech",
       "market_id": "1927582",
       "slug": "will-satoshis-identity-be-revealed-by-december-31",
       "question": "Will Satoshi's identity be revealed by December 31?",
-      "volume24hr_usd": 20642.090444,
+      "volume24hr_usd": 19198.708,
       "volume_total_usd": 1243649.292693,
       "end_date": "2027-01-01",
       "options": [
@@ -412,44 +448,8 @@
         "No"
       ],
       "results_pct": {
-        "Yes": 1.1,
-        "No": 98.9
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
-      "category": "tech",
-      "market_id": "7287078",
-      "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
-      "question": "Jensen Huang announced resignation or removal again by March 31, 2027?",
-      "volume24hr_usd": 19086.649693,
-      "volume_total_usd": 1654400.487616,
-      "end_date": "2027-04-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 23.5,
-        "No": 76.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-18T23:22:36+00:00",
-      "category": "tech",
-      "market_id": "7277961",
-      "slug": "b200-average-rental-price-in-june-2027-above-10pt00",
-      "question": "Will the average Ornn B200 rental price in June 2027 be above $10.00?",
-      "volume24hr_usd": 17584.517922,
-      "volume_total_usd": 82125.556971,
-      "end_date": "2027-07-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 27.5,
-        "No": 72.5
+        "Yes": 1.15,
+        "No": 98.85
       }
     }
   ]
