@@ -1,15 +1,15 @@
 {
-  "captured_at_utc": "2026-12-24T19:47:38+00:00",
+  "captured_at_utc": "2026-12-24T23:55:52+00:00",
   "count": 25,
   "rows": [
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "world",
       "market_id": "559651",
       "slug": "xi-jinping-out-before-2027",
       "question": "Xi Jinping out before 2027?",
-      "volume24hr_usd": 115457.97699,
-      "volume_total_usd": 19418007.738703,
+      "volume24hr_usd": 50147.27699,
+      "volume_total_usd": 19418027.738703,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -21,12 +21,12 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "world",
       "market_id": "1397270",
       "slug": "will-russia-capture-lyman-by-december-31-2026-774",
       "question": "Will Russia capture Lyman by December 31, 2026?",
-      "volume24hr_usd": 1433.59,
+      "volume24hr_usd": 490.59,
       "volume_total_usd": 639975.481498,
       "end_date": "2027-01-01",
       "options": [
@@ -39,7 +39,7 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "world",
       "market_id": "5777421",
       "slug": "will-israel-annex-any-territory-by-march-31-20261016121413379",
@@ -57,7 +57,7 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "world",
       "market_id": "5777420",
       "slug": "will-israel-annex-any-territory-by-june-30-20261016121413379",
@@ -75,7 +75,7 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "world",
       "market_id": "1939065",
       "slug": "will-israel-annex-any-territory-by-december-31-348",
@@ -93,13 +93,13 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "1390948",
       "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
       "question": "Will Tesla sell a Cybercab for 30k or less in 2026?",
-      "volume24hr_usd": 162569.739607,
-      "volume_total_usd": 328673.899111,
+      "volume24hr_usd": 127872.405054,
+      "volume_total_usd": 340222.999111,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -111,13 +111,13 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "7277948",
       "slug": "b200-average-rental-price-in-march-2027-above-10pt00",
       "question": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
-      "volume24hr_usd": 71044.791462,
-      "volume_total_usd": 331161.660807,
+      "volume24hr_usd": 71135.701462,
+      "volume_total_usd": 331252.570807,
       "end_date": "2027-04-01",
       "options": [
         "Yes",
@@ -129,30 +129,48 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "7287077",
       "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
       "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "volume24hr_usd": 55220.610107,
-      "volume_total_usd": 5028048.531392,
+      "volume24hr_usd": 56474.290535,
+      "volume_total_usd": 5029302.21182,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 0.75,
-        "No": 99.25
+        "Yes": 0.8,
+        "No": 99.2
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
+      "category": "tech",
+      "market_id": "7277918",
+      "slug": "b200-average-rental-price-in-february-2027-above-9pt00",
+      "question": "Will the average Ornn B200 rental price in February 2027 be above $9.00?",
+      "volume24hr_usd": 43889.619999,
+      "volume_total_usd": 280517.479901,
+      "end_date": "2027-03-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 19.5,
+        "No": 80.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "7523810",
       "slug": "will-lambda-default-before-2028-1",
       "question": "Will Lambda default before 2028?",
-      "volume24hr_usd": 43589.695416,
+      "volume24hr_usd": 43563.385416,
       "volume_total_usd": 149477.199072,
       "end_date": "2028-01-31",
       "options": [
@@ -165,102 +183,138 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "7492518",
       "slug": "will-anthropic-ant-2027-revenue-be-above-100b",
       "question": "Will Anthropic (ANT) 2027 revenue be above $100B?",
-      "volume24hr_usd": 38857.507566,
-      "volume_total_usd": 233142.255827,
+      "volume24hr_usd": 36723.458676,
+      "volume_total_usd": 234651.765826,
       "end_date": "2028-02-25",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 86.5,
-        "No": 13.5
+        "Yes": 87.5,
+        "No": 12.5
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
-      "category": "tech",
-      "market_id": "2431414",
-      "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 33036.106279,
-      "volume_total_usd": 1328009.843875,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 82.65,
-        "No": 17.35
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "6999516",
       "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
       "question": "Will 4 Jensen Huang affairs be reported by December 31?",
-      "volume24hr_usd": 32384.369902,
-      "volume_total_usd": 843953.596789,
+      "volume24hr_usd": 31240.038703,
+      "volume_total_usd": 845607.783911,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 71.0,
-        "No": 29.0
+        "Yes": 69.0,
+        "No": 31.0
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
-      "category": "tech",
-      "market_id": "2431413",
-      "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 31412.645837,
-      "volume_total_usd": 1500947.688116,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 8.0,
-        "No": 92.0
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "7278007",
       "slug": "h100-average-rental-price-in-january-2027-above-2pt70",
       "question": "Will the average Ornn H100 rental price in January 2027 be above $2.70?",
-      "volume24hr_usd": 29561.017764,
-      "volume_total_usd": 976202.15012,
+      "volume24hr_usd": 30642.670491,
+      "volume_total_usd": 977642.28012,
       "end_date": "2027-02-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 41.5,
-        "No": 58.5
+        "Yes": 42.5,
+        "No": 57.5
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
+      "category": "tech",
+      "market_id": "2431413",
+      "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 28173.12283,
+      "volume_total_usd": 1503216.717973,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 7.5,
+        "No": 92.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
+      "category": "tech",
+      "market_id": "2431414",
+      "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will OpenAI have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 27513.045916,
+      "volume_total_usd": 1329712.610582,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 83.3,
+        "No": 16.7
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
+      "category": "tech",
+      "market_id": "7278009",
+      "slug": "h100-average-rental-price-in-january-2027-above-2pt50",
+      "question": "Will the average Ornn H100 rental price in January 2027 be above $2.50?",
+      "volume24hr_usd": 27251.295891,
+      "volume_total_usd": 105424.037487,
+      "end_date": "2027-02-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 75.5,
+        "No": 24.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
+      "category": "tech",
+      "market_id": "676739",
+      "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+      "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+      "volume24hr_usd": 26395.754199,
+      "volume_total_usd": 2890339.918073,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 0.25,
+        "No": 99.75
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "7277656",
       "slug": "b300-average-rental-price-in-january-2027-above-10pt00",
       "question": "Will the average Ornn B300 rental price in January 2027 be above $10.00?",
-      "volume24hr_usd": 26970.028937,
+      "volume24hr_usd": 26063.358937,
       "volume_total_usd": 197497.469911,
       "end_date": "2027-02-01",
       "options": [
@@ -273,67 +327,67 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
+      "category": "tech",
+      "market_id": "7486576",
+      "slug": "p-vs-np-proven-unequal-by-end-of-2027",
+      "question": "P vs NP proven unequal by end of 2027?",
+      "volume24hr_usd": 24049.19975,
+      "volume_total_usd": 118414.591445,
+      "end_date": "2028-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 42.5,
+        "No": 57.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "2431412",
       "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
       "question": "Will Google have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 26228.564929,
-      "volume_total_usd": 1851408.941248,
+      "volume24hr_usd": 23867.773559,
+      "volume_total_usd": 1854952.671651,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 7.7,
-        "No": 92.3
+        "Yes": 7.55,
+        "No": 92.45
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
-      "market_id": "7277654",
-      "slug": "b300-average-rental-price-in-january-2027-above-11pt00",
-      "question": "Will the average Ornn B300 rental price in January 2027 be above $11.00?",
-      "volume24hr_usd": 25240.993428,
-      "volume_total_usd": 796410.031558,
-      "end_date": "2027-02-01",
+      "market_id": "7276619",
+      "slug": "h100-average-rental-price-in-december-2026-above-2pt80",
+      "question": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
+      "volume24hr_usd": 23567.165583,
+      "volume_total_usd": 642953.940732,
+      "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 22.5,
-        "No": 77.5
+        "Yes": 24.5,
+        "No": 75.5
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
-      "category": "tech",
-      "market_id": "7737443",
-      "slug": "will-perplexity-default-before-2028",
-      "question": "Will Perplexity default before 2028?",
-      "volume24hr_usd": 23975.889995,
-      "volume_total_usd": 56188.202866,
-      "end_date": "2028-01-31",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 11.5,
-        "No": 88.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "2431423",
       "slug": "will-meta-have-the-best-ai-model-at-the-end-of-december-2026",
       "question": "Will Meta have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 22740.34031,
-      "volume_total_usd": 649333.03699,
+      "volume24hr_usd": 22851.91271,
+      "volume_total_usd": 649444.60939,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -345,111 +399,57 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
-      "category": "tech",
-      "market_id": "676739",
-      "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
-      "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
-      "volume24hr_usd": 22595.194199,
-      "volume_total_usd": 2886429.418073,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 0.25,
-        "No": 99.75
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
-      "category": "tech",
-      "market_id": "7277467",
-      "slug": "b300-average-rental-price-in-december-2026-above-10pt50",
-      "question": "Will the average Ornn B300 rental price in December 2026 be above $10.50?",
-      "volume24hr_usd": 21690.48059,
-      "volume_total_usd": 405833.381623,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 12.5,
-        "No": 87.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
-      "category": "tech",
-      "market_id": "7277664",
-      "slug": "b300-average-rental-price-in-february-2027-above-12pt00",
-      "question": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
-      "volume24hr_usd": 20570.86878,
-      "volume_total_usd": 467938.537069,
-      "end_date": "2027-03-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 19.5,
-        "No": 80.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
-      "category": "tech",
-      "market_id": "7362362",
-      "slug": "h200-average-rental-price-in-february-2027-above-7pt00",
-      "question": "Will the average Ornn H200 rental price in February 2027 be above $7.00?",
-      "volume24hr_usd": 18999.549689,
-      "volume_total_usd": 365921.018936,
-      "end_date": "2027-03-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 10.5,
-        "No": 89.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
       "market_id": "7362309",
       "slug": "h200-average-rental-price-in-december-2026-above-5pt50",
       "question": "Will the average Ornn H200 rental price in December 2026 be above $5.50?",
-      "volume24hr_usd": 18517.502037,
-      "volume_total_usd": 98331.180505,
+      "volume24hr_usd": 21687.01186,
+      "volume_total_usd": 102745.933037,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 26.25,
-        "No": 73.75
+        "Yes": 27.55,
+        "No": 72.45
       }
     },
     {
-      "captured_at_utc": "2026-12-24T19:47:38+00:00",
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
       "category": "tech",
-      "market_id": "7362375",
-      "slug": "h200-average-rental-price-in-january-2027-above-5pt50",
-      "question": "Will the average Ornn H200 rental price in January 2027 be above $5.50?",
-      "volume24hr_usd": 18030.707491,
-      "volume_total_usd": 251500.853495,
+      "market_id": "7278006",
+      "slug": "h100-average-rental-price-in-january-2027-above-2pt80",
+      "question": "Will the average Ornn H100 rental price in January 2027 be above $2.80?",
+      "volume24hr_usd": 21082.439389,
+      "volume_total_usd": 932137.2995,
       "end_date": "2027-02-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 20.5,
-        "No": 79.5
+        "Yes": 30.5,
+        "No": 69.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-24T23:55:52+00:00",
+      "category": "tech",
+      "market_id": "7278008",
+      "slug": "h100-average-rental-price-in-january-2027-above-2pt60",
+      "question": "Will the average Ornn H100 rental price in January 2027 be above $2.60?",
+      "volume24hr_usd": 19134.336908,
+      "volume_total_usd": 446474.224478,
+      "end_date": "2027-02-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 58.5,
+        "No": 41.5
       }
     }
   ]
