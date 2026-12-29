@@ -1,15 +1,15 @@
 {
-  "captured_at_utc": "2026-12-29T10:29:32+00:00",
-  "count": 25,
+  "captured_at_utc": "2026-12-29T18:32:06+00:00",
+  "count": 27,
   "rows": [
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "world",
       "market_id": "559651",
       "slug": "xi-jinping-out-before-2027",
       "question": "Xi Jinping out before 2027?",
-      "volume24hr_usd": 120880.569382,
-      "volume_total_usd": 19689354.23894,
+      "volume24hr_usd": 120988.111054,
+      "volume_total_usd": 19697246.383946,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -21,25 +21,61 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "world",
       "market_id": "1397270",
       "slug": "will-russia-capture-lyman-by-december-31-2026-774",
       "question": "Will Russia capture Lyman by December 31, 2026?",
-      "volume24hr_usd": 11.43,
-      "volume_total_usd": 640901.311498,
+      "volume24hr_usd": 596.33,
+      "volume_total_usd": 641497.641498,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 0.7,
-        "No": 99.3
+        "Yes": 0.55,
+        "No": 99.45
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "world",
+      "market_id": "8114215",
+      "slug": "will-russia-capture-lyman-by-march-31-2027",
+      "question": "Will Russia capture Lyman by March 31, 2027?",
+      "volume24hr_usd": 0.0,
+      "volume_total_usd": 0.0,
+      "end_date": "2027-04-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 38.5,
+        "No": 61.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "world",
+      "market_id": "8114214",
+      "slug": "will-russia-capture-lyman-by-june-30-2027",
+      "question": "Will Russia capture Lyman by June 30, 2027?",
+      "volume24hr_usd": 0.0,
+      "volume_total_usd": 0.0,
+      "end_date": "2027-07-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 50.5,
+        "No": 49.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "world",
       "market_id": "5777421",
       "slug": "will-israel-annex-any-territory-by-march-31-20261016121413379",
@@ -57,7 +93,7 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "world",
       "market_id": "5777420",
       "slug": "will-israel-annex-any-territory-by-june-30-20261016121413379",
@@ -75,7 +111,7 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "world",
       "market_id": "1939065",
       "slug": "will-israel-annex-any-territory-by-december-31-348",
@@ -93,175 +129,139 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "2431417",
-      "slug": "will-xai-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will xAI have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 123196.520544,
-      "volume_total_usd": 908695.140023,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 0.8,
-        "No": 99.2
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "tech",
       "market_id": "2431414",
       "slug": "will-openai-have-the-best-ai-model-at-the-end-of-december-2026",
       "question": "Will OpenAI have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 104402.526962,
-      "volume_total_usd": 1659614.685415,
+      "volume24hr_usd": 127423.887976,
+      "volume_total_usd": 1708679.651021,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 83.25,
-        "No": 16.75
+        "Yes": 87.2,
+        "No": 12.8
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "2431417",
+      "slug": "will-xai-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will xAI have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 107783.444833,
+      "volume_total_usd": 956142.290943,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 0.7,
+        "No": 99.3
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "2431413",
+      "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will Anthropic have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 90688.797952,
+      "volume_total_usd": 1817139.756153,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 0.35,
+        "No": 99.65
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "tech",
       "market_id": "7518571",
       "slug": "will-the-next-grok-model-4pt8-be-released-on-december-29-2026",
       "question": "Will the next Grok model (4.8+) be released on December 29, 2026?",
-      "volume24hr_usd": 84036.197985,
-      "volume_total_usd": 85347.736931,
+      "volume24hr_usd": 74984.258666,
+      "volume_total_usd": 95308.098306,
       "end_date": "2026-12-30",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 5.2,
-        "No": 94.8
+        "Yes": 2.2,
+        "No": 97.8
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "tech",
-      "market_id": "7504242",
-      "slug": "next-grok-model-4pt8-released-by-december-31-2026",
-      "question": "Next Grok Model (4.8+) released by December 31, 2026?",
-      "volume24hr_usd": 69120.766299,
-      "volume_total_usd": 168504.375309,
+      "market_id": "2431412",
+      "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
+      "question": "Will Google have the best AI model at the end of December 2026?",
+      "volume24hr_usd": 74615.277702,
+      "volume_total_usd": 2167061.798801,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 17.0,
-        "No": 83.0
+        "Yes": 11.2,
+        "No": 88.8
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "2431413",
-      "slug": "will-anthropic-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will Anthropic have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 68704.890423,
-      "volume_total_usd": 1776848.120527,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 1.05,
-        "No": 98.95
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "tech",
       "market_id": "7706417",
       "slug": "will-mistral-ai-be-acquired-or-acquihired-before-2028",
       "question": "Will Mistral AI be acquired or acquihired before 2028?",
-      "volume24hr_usd": 63854.654236,
-      "volume_total_usd": 134320.888339,
+      "volume24hr_usd": 74499.720189,
+      "volume_total_usd": 144965.954292,
       "end_date": "2028-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 14.5,
-        "No": 85.5
+        "Yes": 12.0,
+        "No": 88.0
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "tech",
-      "market_id": "2431412",
-      "slug": "will-google-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will Google have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 60759.735994,
-      "volume_total_usd": 2127207.532561,
+      "market_id": "7504242",
+      "slug": "next-grok-model-4pt8-released-by-december-31-2026",
+      "question": "Next Grok Model (4.8+) released by December 31, 2026?",
+      "volume24hr_usd": 45241.322101,
+      "volume_total_usd": 176076.495644,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 13.3,
-        "No": 86.7
+        "Yes": 25.0,
+        "No": 75.0
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "7277918",
-      "slug": "b200-average-rental-price-in-february-2027-above-9pt00",
-      "question": "Will the average Ornn B200 rental price in February 2027 be above $9.00?",
-      "volume24hr_usd": 36269.228624,
-      "volume_total_usd": 320116.318525,
-      "end_date": "2027-03-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 16.5,
-        "No": 83.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "7518574",
-      "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
-      "question": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
-      "volume24hr_usd": 36074.584485,
-      "volume_total_usd": 53584.022956,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 81.2,
-        "No": 18.8
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "tech",
       "market_id": "7287077",
       "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
       "question": "Jensen Huang announced resignation or removal again by December 31, 2026?",
-      "volume24hr_usd": 35143.98,
-      "volume_total_usd": 5365429.54561,
+      "volume24hr_usd": 39894.92,
+      "volume_total_usd": 5371686.46561,
       "end_date": "2027-01-01",
       "options": [
         "Yes",
@@ -273,14 +273,194 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "7277918",
+      "slug": "b200-average-rental-price-in-february-2027-above-9pt00",
+      "question": "Will the average Ornn B200 rental price in February 2027 be above $9.00?",
+      "volume24hr_usd": 37451.455847,
+      "volume_total_usd": 321298.545748,
+      "end_date": "2027-03-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 17.5,
+        "No": 82.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "7362369",
+      "slug": "h200-average-rental-price-in-february-2027-above-5pt00",
+      "question": "Will the average Ornn H200 rental price in February 2027 be above $5.00?",
+      "volume24hr_usd": 35819.860915,
+      "volume_total_usd": 160920.980798,
+      "end_date": "2027-03-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 41.5,
+        "No": 58.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "6999516",
+      "slug": "will-4-jensen-huang-affairs-be-reported-by-december-31",
+      "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+      "volume24hr_usd": 34776.125439,
+      "volume_total_usd": 1053231.479763,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 79.5,
+        "No": 20.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "7518574",
+      "slug": "will-there-be-no-next-grok-model-4pt8-release-by-december-31-2026",
+      "question": "Will there be no next Grok model (4.8+) release by December 31, 2026?",
+      "volume24hr_usd": 29422.642131,
+      "volume_total_usd": 56906.694313,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 73.9,
+        "No": 26.1
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "7277664",
+      "slug": "b300-average-rental-price-in-february-2027-above-12pt00",
+      "question": "Will the average Ornn B300 rental price in February 2027 be above $12.00?",
+      "volume24hr_usd": 28617.135728,
+      "volume_total_usd": 531910.531211,
+      "end_date": "2027-03-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 11.5,
+        "No": 88.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "6999519",
+      "slug": "will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
+      "question": "Will 7 or more Jensen Huang affairs be reported by December 31?",
+      "volume24hr_usd": 27508.87875,
+      "volume_total_usd": 504999.429354,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 1.95,
+        "No": 98.05
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "7277905",
+      "slug": "b200-average-rental-price-in-january-2027-above-8pt00",
+      "question": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
+      "volume24hr_usd": 26652.513591,
+      "volume_total_usd": 182842.836919,
+      "end_date": "2027-02-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 39.5,
+        "No": 60.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "7518573",
+      "slug": "will-the-next-grok-model-4pt8-be-released-on-december-31-2026",
+      "question": "Will the next Grok model (4.8+) be released on December 31, 2026?",
+      "volume24hr_usd": 25182.699922,
+      "volume_total_usd": 31790.695104,
+      "end_date": "2027-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 11.65,
+        "No": 88.35
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "tech",
       "market_id": "7706412",
       "slug": "will-google-acquire-or-acquihire-an-ai-lab-before-2028",
       "question": "Will Google acquire or acquihire an AI lab before 2028?",
-      "volume24hr_usd": 29894.020348,
-      "volume_total_usd": 132434.856095,
+      "volume24hr_usd": 24678.598681,
+      "volume_total_usd": 133006.636095,
       "end_date": "2028-01-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 27.0,
+        "No": 73.0
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "7278028",
+      "slug": "h100-average-rental-price-in-march-2027-above-2pt60",
+      "question": "Will the average Ornn H100 rental price in March 2027 be above $2.60?",
+      "volume24hr_usd": 24213.203845,
+      "volume_total_usd": 501691.420142,
+      "end_date": "2027-04-01",
+      "options": [
+        "Yes",
+        "No"
+      ],
+      "results_pct": {
+        "Yes": 54.5,
+        "No": 45.5
+      }
+    },
+    {
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
+      "category": "tech",
+      "market_id": "7492522",
+      "slug": "will-anthropic-ant-2027-revenue-be-above-180b",
+      "question": "Will Anthropic (ANT) 2027 revenue be above $180B?",
+      "volume24hr_usd": 22405.025731,
+      "volume_total_usd": 148481.809405,
+      "end_date": "2028-02-25",
       "options": [
         "Yes",
         "No"
@@ -291,165 +471,21 @@
       }
     },
     {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
+      "captured_at_utc": "2026-12-29T18:32:06+00:00",
       "category": "tech",
-      "market_id": "7518573",
-      "slug": "will-the-next-grok-model-4pt8-be-released-on-december-31-2026",
-      "question": "Will the next Grok model (4.8+) be released on December 31, 2026?",
-      "volume24hr_usd": 28793.493278,
-      "volume_total_usd": 29649.085412,
-      "end_date": "2027-01-01",
+      "market_id": "7287078",
+      "slug": "jensen-huang-announced-resignation-or-removal-again-by-march-31-2027",
+      "question": "Jensen Huang announced resignation or removal again by March 31, 2027?",
+      "volume24hr_usd": 22200.748183,
+      "volume_total_usd": 1902013.044948,
+      "end_date": "2027-04-01",
       "options": [
         "Yes",
         "No"
       ],
       "results_pct": {
-        "Yes": 8.45,
-        "No": 91.55
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "7277905",
-      "slug": "b200-average-rental-price-in-january-2027-above-8pt00",
-      "question": "Will the average Ornn B200 rental price in January 2027 be above $8.00?",
-      "volume24hr_usd": 27177.58633,
-      "volume_total_usd": 182158.824659,
-      "end_date": "2027-02-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 37.5,
-        "No": 62.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "7518572",
-      "slug": "will-the-next-grok-model-4pt8-be-released-on-december-30-2026",
-      "question": "Will the next Grok model (4.8+) be released on December 30, 2026?",
-      "volume24hr_usd": 25096.534137,
-      "volume_total_usd": 26043.916089,
-      "end_date": "2026-12-31",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 8.1,
-        "No": 91.9
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "2431423",
-      "slug": "will-meta-have-the-best-ai-model-at-the-end-of-december-2026",
-      "question": "Will Meta have the best AI model at the end of December 2026?",
-      "volume24hr_usd": 23897.1265,
-      "volume_total_usd": 716369.214321,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 0.05,
-        "No": 99.95
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "7278018",
-      "slug": "h100-average-rental-price-in-february-2027-above-2pt60",
-      "question": "Will the average Ornn H100 rental price in February 2027 be above $2.60?",
-      "volume24hr_usd": 23244.852385,
-      "volume_total_usd": 432037.157468,
-      "end_date": "2027-03-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 53.5,
-        "No": 46.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "7362369",
-      "slug": "h200-average-rental-price-in-february-2027-above-5pt00",
-      "question": "Will the average Ornn H200 rental price in February 2027 be above $5.00?",
-      "volume24hr_usd": 23152.485379,
-      "volume_total_usd": 147856.549742,
-      "end_date": "2027-03-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 37.5,
-        "No": 62.5
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "6999519",
-      "slug": "will-7-or-more-jensen-huang-affairs-be-reported-by-december-31",
-      "question": "Will 7 or more Jensen Huang affairs be reported by December 31?",
-      "volume24hr_usd": 22502.074364,
-      "volume_total_usd": 497643.354968,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 2.1,
-        "No": 97.9
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "7518570",
-      "slug": "will-the-next-grok-model-4pt8-be-released-on-december-28-2026",
-      "question": "Will the next Grok model (4.8+) be released on December 28, 2026?",
-      "volume24hr_usd": 22420.879178,
-      "volume_total_usd": 24506.279113,
-      "end_date": "2026-12-29",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 0.05,
-        "No": 99.95
-      }
-    },
-    {
-      "captured_at_utc": "2026-12-29T10:29:32+00:00",
-      "category": "tech",
-      "market_id": "676741",
-      "slug": "will-apple-be-the-largest-company-in-the-world-by-market-cap-on-december-31-291",
-      "question": "Will Apple be the largest company in the world by market cap on December 31?",
-      "volume24hr_usd": 22286.892063,
-      "volume_total_usd": 2294088.632748,
-      "end_date": "2027-01-01",
-      "options": [
-        "Yes",
-        "No"
-      ],
-      "results_pct": {
-        "Yes": 99.55,
-        "No": 0.45
+        "Yes": 13.5,
+        "No": 86.5
       }
     }
   ]
